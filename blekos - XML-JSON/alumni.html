@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Alumni Platform</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: Arial, sans-serif;
+        display: flex;
+        height: 100vh;
+        background-color: #f4f4f4;
+      }
+
+      #left {
+        width: 200px;
+        background-color: #2c3e50;
+        padding: 20px;
+        color: #ecf0f1;
+        display: flex;
+        flex-direction: column;
+        box-shadow: 2px 0 10px rgba(0, 0, 0, 0.1);
+      }
+
+      #left button {
+        background: #34495e;
+        color: white;
+        padding: 15px;
+        margin: 10px 0;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        font-size: 16px;
+        transition: 0.3s;
+      }
+
+      #left button:hover,
+      #left button.active {
+        background-color: #1abc9c;
+      }
+
+      #right {
+        flex: 1;
+        padding: 30px;
+        overflow-y: auto;
+      }
+
+      h2 {
+        color: #2c3e50;
+        font-size: 2em;
+        margin-bottom: 20px;
+      }
+
+      .graduate,
+      .general {
+        background: white;
+        padding: 20px;
+        margin-bottom: 20px;
+        border-radius: 8px;
+        border: 1px solid #ddd;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+      }
+
+      .graduate h3 {
+        font-size: 1.5em;
+        color: #16a085;
+        margin-bottom: 10px;
+      }
+
+      .graduate p,
+      .graduate div {
+        font-size: 16px;
+        color: #555;
+        line-height: 1.6;
+        margin-bottom: 10px;
+      }
+
+      .graduate a {
+        color: #1abc9c;
+        font-weight: bold;
+        text-decoration: none;
+      }
+
+      .graduate a:hover {
+        text-decoration: underline;
+      }
+
+      .employment {
+        padding-left: 10px;
+        border-left: 3px solid #1abc9c;
+        margin: 10px 0;
+      }
+
+      strong {
+        color: #2c3e50;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="left">
+      <button id="loadXML">Load XML</button>
+      <button id="loadJSON">Load JSON</button>
+      <button id="clearBtn">Clear</button>
+    </div>
+
+    <div id="right">
+      <h2>Alumni Data</h2>
+    </div>
+
+    <script>
+      const rightDiv = document.getElementById("right");
+      const buttons = document.querySelectorAll("#left button");
+
+      const clearRight = () => {
+        rightDiv.innerHTML = "<h2>Alumni Data</h2>";
+        buttons.forEach((btn) => btn.classList.remove("active"));
+      };
+
+      const renderGeneralInfo = (info) => {
+        const div = document.createElement("div");
+        div.className = "general";
+        div.innerHTML = `
+          <h3>General Information</h3>
+          <strong>System Message:</strong> ${info.systemMessage}<br>
+          <strong>Username:</strong> ${info.username}<br>
+          <strong>Timestamp:</strong> ${info.timestamp}<br>
+          <strong>Geo Coordinates:</strong> ${
+            info.geoCoordinates
+              ? `Latitude: ${info.geoCoordinates.latitude}, Longitude: ${info.geoCoordinates.longitude}`
+              : "Not available"
+          }
+        `;
+        rightDiv.appendChild(div);
+      };
+
+      const renderGraduate = (grad) => {
+        const div = document.createElement("div");
+        div.className = "graduate";
+
+        const phones = grad.phones
+          .map((p) => `${p.type}: ${p.number}`)
+          .join("<br>");
+        const socials = Object.entries(grad.socialMedia || {})
+          .map(([k, v]) => `${k}: <a href="${v}" target="_blank">${v}</a>`)
+          .join("<br>");
+        const employments = grad.employments
+          .map(
+            (emp) => `
+          <div class="employment">
+            <strong>Employer:</strong> ${emp.employer}<br>
+            <strong>Site:</strong> <a href="${emp.site}" target="_blank">${
+              emp.site
+            }</a><br>
+            <strong>Period:</strong> ${emp.period.from} to ${emp.period.to}<br>
+            <strong>Field:</strong> ${emp.field.name} (${
+              emp.field.relatedToStudies
+                ? "related to studies"
+                : "not related to studies"
+            })<br>
+            <strong>Coordinates:</strong> ${
+              emp.employerGeoCoordinates
+                ? `Latitude: ${emp.employerGeoCoordinates.latitude}, Longitude: ${emp.employerGeoCoordinates.longitude}`
+                : "Not available"
+            }
+          </div>
+        `
+          )
+          .join("");
+
+        div.innerHTML = `
+          <strong>${grad.name} ${grad.surname}</strong><br>
+          Admission Year: ${grad.admissionYear}<br>
+          Graduation Date: ${grad.graduationDate}<br>
+          Degree Grade: ${grad.degreeGrade}<br><br>
+          <strong>Origin:</strong> ${grad.origin.region}, ${grad.origin.city}<br>
+          <strong>Current Address:</strong> ${grad.currentAddress.street} ${grad.currentAddress.number}, ${grad.currentAddress.city}, ${grad.currentAddress.zip}, ${grad.currentAddress.country}<br><br>
+          <strong>Phones:</strong><br>${phones}<br><br>
+          <strong>Social Media:</strong><br>${socials}<br><br>
+          <strong>Employment:</strong><br>${employments}
+        `;
+        rightDiv.appendChild(div);
+      };
+
+      const parseXMLData = (xml) => {
+        const parser = new DOMParser();
+        const xmlDoc = parser.parseFromString(xml, "application/xml");
+        const general = xmlDoc.querySelector("general");
+
+        const info = {
+          systemMessage: general.querySelector("systemMessage").textContent,
+          username: general.querySelector("username").textContent,
+          timestamp: general.querySelector("timestamp").textContent,
+          geoCoordinates: general.querySelector("geoCoordinates")
+            ? {
+                latitude: general
+                  .querySelector("geoCoordinates")
+                  .getAttribute("latitude"),
+                longitude: general
+                  .querySelector("geoCoordinates")
+                  .getAttribute("longitude"),
+              }
+            : null,
+        };
+        renderGeneralInfo(info);
+
+        const graduates = xmlDoc.querySelectorAll("graduate");
+        graduates.forEach((grad) => {
+          const graduate = {
+            name: grad.querySelector("name").textContent,
+            surname: grad.querySelector("surname").textContent,
+            admissionYear: grad.querySelector("admissionYear").textContent,
+            graduationDate: grad.querySelector("graduationDate").textContent,
+            degreeGrade: grad.querySelector("degreeGrade").textContent,
+            origin: {
+              region: grad.querySelector("origin > region").textContent,
+              city: grad.querySelector("origin > city").textContent,
+            },
+            currentAddress: {
+              street: grad.querySelector("currentAddress > street").textContent,
+              number: grad.querySelector("currentAddress > number").textContent,
+              city: grad.querySelector("currentAddress > city").textContent,
+              zip: grad.querySelector("currentAddress > zip").textContent,
+              country: grad.querySelector("currentAddress > country")
+                .textContent,
+            },
+            phones: Array.from(grad.querySelectorAll("phone")).map((p) => ({
+              type: p.getAttribute("type"),
+              number: p.textContent,
+            })),
+            socialMedia: Array.from(
+              grad.querySelector("socialMedia")?.children || []
+            ).reduce((acc, node) => {
+              acc[node.tagName] = node.textContent;
+              return acc;
+            }, {}),
+            employments: Array.from(grad.querySelectorAll("employment")).map(
+              (emp) => ({
+                employer: emp.querySelector("employer").textContent,
+                site: emp.querySelector("site").textContent,
+                period: {
+                  from: emp.querySelector("from").textContent,
+                  to: emp.querySelector("to").textContent,
+                },
+                field: {
+                  name: emp.querySelector("field").textContent,
+                  relatedToStudies:
+                    emp
+                      .querySelector("field")
+                      .getAttribute("relatedToStudies") === "yes",
+                },
+                employerGeoCoordinates: emp.querySelector(
+                  "employerGeoCoordinates"
+                )
+                  ? {
+                      latitude: emp
+                        .querySelector("employerGeoCoordinates")
+                        .getAttribute("latitude"),
+                      longitude: emp
+                        .querySelector("employerGeoCoordinates")
+                        .getAttribute("longitude"),
+                    }
+                  : null,
+              })
+            ),
+          };
+          renderGraduate(graduate);
+        });
+      };
+
+      const loadJSON = () => {
+        clearRight();
+        fetch("alumni.json")
+          .then((res) => res.json())
+          .then((data) => {
+            renderGeneralInfo(data.general);
+            data.graduates.forEach(renderGraduate);
+          })
+          .catch(
+            (err) =>
+              (rightDiv.innerHTML += `<p style="color:red;">Error: ${err.message}</p>`)
+          );
+      };
+
+      const loadXML = () => {
+        clearRight();
+        fetch("alumni.xml")
+          .then((res) => res.text())
+          .then(parseXMLData)
+          .catch(
+            (err) =>
+              (rightDiv.innerHTML += `<p style="color:red;">Error: ${err.message}</p>`)
+          );
+      };
+
+      document.getElementById("clearBtn").addEventListener("click", clearRight);
+      document.getElementById("loadXML").addEventListener("click", function () {
+        loadXML();
+        this.classList.add("active");
+      });
+      document
+        .getElementById("loadJSON")
+        .addEventListener("click", function () {
+          loadJSON();
+          this.classList.add("active");
+        });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,199 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE alumniData [
+    <!ELEMENT alumniData (general, graduate*)>
+
+    <!ELEMENT general (geoCoordinates, timestamp, systemMessage, username?)>
+    <!ELEMENT geoCoordinates EMPTY>
+    <!ATTLIST geoCoordinates
+        latitude CDATA #IMPLIED
+        longitude CDATA #IMPLIED>
+    <!ELEMENT timestamp (#PCDATA)>
+    <!ELEMENT systemMessage (#PCDATA)>
+    <!ELEMENT username (#PCDATA)>
+
+    <!ELEMENT graduate (name, surname, admissionYear, graduationDate, degreeGrade,
+                      origin, currentAddress, phones, email, website?, socialMedia?, employments*)>
+    <!ATTLIST graduate id CDATA #REQUIRED>
+
+    <!ELEMENT name (#PCDATA)>
+    <!ELEMENT surname (#PCDATA)>
+    <!ELEMENT admissionYear (#PCDATA)>
+    <!ELEMENT graduationDate (#PCDATA)>
+    <!ELEMENT degreeGrade (#PCDATA)>
+
+    <!ELEMENT origin (region, city)>
+    <!ELEMENT region (#PCDATA)>
+    <!ELEMENT city (#PCDATA)>
+
+    <!ELEMENT currentAddress (street, number, city, zip, country)>
+    <!ELEMENT street (#PCDATA)>
+    <!ELEMENT number (#PCDATA)>
+    <!ELEMENT zip (#PCDATA)>
+    <!ELEMENT country (#PCDATA)>
+
+    <!ELEMENT phones (phone*)>
+    <!ELEMENT phone (#PCDATA)>
+    <!ATTLIST phone type (Landline|Mobile) #IMPLIED>
+
+    <!ELEMENT email (#PCDATA)>
+    <!ELEMENT website (#PCDATA)>
+
+    <!ELEMENT socialMedia (Facebook?, Instagram?, X?, Linkedin?)>
+    <!ELEMENT Facebook (#PCDATA)>
+    <!ELEMENT Instagram (#PCDATA)>
+    <!ELEMENT X (#PCDATA)>
+    <!ELEMENT Linkedin (#PCDATA)>
+
+    <!ELEMENT employments (employment+)>
+    <!ELEMENT employment (employer, site, period, field, employerGeoCoordinates?)>
+    <!ELEMENT employer (#PCDATA)>
+    <!ELEMENT site (#PCDATA)>
+    <!ELEMENT period (from, to)>
+    <!ELEMENT from (#PCDATA)>
+    <!ELEMENT to (#PCDATA)>
+    <!ELEMENT field (#PCDATA)>
+    <!ATTLIST field relatedToStudies (yes|no) "no">
+    <!ELEMENT employerGeoCoordinates EMPTY>
+    <!ATTLIST employerGeoCoordinates
+        latitude CDATA #IMPLIED
+        longitude CDATA #IMPLIED>
+]>
+
+<alumniData>
+    <general>
+        <geoCoordinates latitude="40.5527" longitude="23.0217" />
+        <timestamp>2025-04-03T12:00:00Z</timestamp>
+        <systemMessage>Welcome to the alumni platform!</systemMessage>
+        <username>achilleasmplekos</username>
+    </general>
+
+    <graduate id="1">
+        <name>Achilleas</name>
+        <surname>Blekos</surname>
+        <admissionYear>2015</admissionYear>
+        <graduationDate>12/2021</graduationDate>
+        <degreeGrade>6.63</degreeGrade>
+        <origin>
+            <region>Thermi</region>
+            <city>Thessaloniki</city>
+        </origin>
+        <currentAddress>
+            <street>Dimokritou</street>
+            <number>13</number>
+            <city>Thermi</city>
+            <zip>57001</zip>
+            <country>Greece</country>
+        </currentAddress>
+        <phones>
+            <phone type="Mobile">+30 6977421229</phone>
+            <phone type="Landline">+30 2310464896</phone>
+        </phones>
+        <email>ablekos@uth.gr</email>
+        <website>https://github.com/achilleasblekos</website>
+        <socialMedia>
+            <Linkedin>https://www.linkedin.com/in/achilleas-mplekos-550365225/</Linkedin>
+        </socialMedia>
+        <employments>
+            <employment>
+                <employer>Centre for Research &amp; Technology Hellas</employer>
+                <site>https://www.certh.gr</site>
+                <period>
+                    <from>08/2022</from>
+                    <to>Present</to>
+                </period>
+                <field relatedToStudies="yes">Research Software Engineer</field>
+                <employerGeoCoordinates latitude="40.5191" longitude="22.9999" />
+            </employment>
+        </employments>
+    </graduate>
+
+    <graduate id="2">
+        <name>Eleni</name>
+        <surname>Konstantinou</surname>
+        <admissionYear>2016</admissionYear>
+        <graduationDate>12/2021</graduationDate>
+        <degreeGrade>7.5</degreeGrade>
+        <origin>
+            <region>Attica</region>
+            <city>Marousi</city>
+        </origin>
+        <currentAddress>
+            <street>Kifisias Avenue</street>
+            <number>210</number>
+            <city>Athens</city>
+            <zip>15124</zip>
+            <country>Greece</country>
+        </currentAddress>
+        <phones>
+            <phone type="Mobile">+ 30 6987654321</phone>
+        </phones>
+        <email>eleni.konst@example.com</email>
+        <website>https://elenikon.dev</website>
+        <socialMedia>
+            <X>twitter.com/elenikon</X>
+            <Linkedin>https://www.linkedin.com/in/elenikon</Linkedin>
+        </socialMedia>
+        <employments>
+            <employment>
+                <employer>eFood</employer>
+                <site>https://efood.gr</site>
+                <period>
+                    <from>03/2022</from>
+                    <to>05/2024</to>
+                </period>
+                <field relatedToStudies="no">Customer Support</field>
+                <employerGeoCoordinates latitude="37.9838" longitude="23.7275" />
+            </employment>
+            <employment>
+                <employer>SingularLogic</employer>
+                <site>https://singularlogic.eu</site>
+                <period>
+                    <from>06/2024</from>
+                    <to>Present</to>
+                </period>
+                <field relatedToStudies="yes">System Analysis</field>
+                <employerGeoCoordinates latitude="37.9810" longitude="23.7456" />
+            </employment>
+        </employments>
+    </graduate>
+
+    <graduate id="3">
+        <name>Kostas</name>
+        <surname>Alexandris</surname>
+        <admissionYear>2018</admissionYear>
+        <graduationDate>11/2023</graduationDate>
+        <degreeGrade>9.0</degreeGrade>
+        <origin>
+            <region>Magnesia</region>
+            <city>Volos</city>
+        </origin>
+        <currentAddress>
+            <street>Yiolkou</street>
+            <number>150</number>
+            <city>Volos</city>
+            <zip>38221</zip>
+            <country>Greece</country>
+        </currentAddress>
+        <phones>
+            <phone type="Mobile"> +30 6934567890</phone>
+        </phones>
+        <email>kostas.alex@example.com</email>
+        <website>https://kostasdev.com</website>
+        <socialMedia>
+            <Facebook>fb.com/kostas.aleX</Facebook>
+            <X>twitter.com/kostasaleX</X>
+        </socialMedia>
+        <employments>
+            <employment>
+                <employer>OTE Group</employer>
+                <site>https://ote.gr</site>
+                <period>
+                    <from>01/2024</from>
+                    <to>Present</to>
+                </period>
+                <field relatedToStudies="yes">Network Management</field>
+                <employerGeoCoordinates latitude="37.9945" longitude="23.7353" />
+            </employment>
+        </employments>
+    </graduate>
+</alumniData>

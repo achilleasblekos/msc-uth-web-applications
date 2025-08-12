@@ -1,0 +1,179 @@
+{
+  "general": {
+    "geoCoordinates": {
+      "latitude": "40.5527",
+      "longitude": "23.0217"
+    },
+    "timestamp": "2025-04-03T12:00:00Z",
+    "systemMessage": "Welcome to the alumni platform!",
+    "username": "achilleasmplekos"
+  },
+  "graduates": [
+    {
+      "id": "1",
+      "name": "Achilleas",
+      "surname": "Blekos",
+      "admissionYear": "2015",
+      "graduationDate": "12/2021",
+      "degreeGrade": "6.63",
+      "origin": {
+        "region": "Thermi",
+        "city": "Thessaloniki"
+      },
+      "currentAddress": {
+        "street": "Dimokritou",
+        "number": "13",
+        "city": "Thermi",
+        "zip": "57001",
+        "country": "Greece"
+      },
+      "phones": [
+        {
+          "type": "Mobile",
+          "number": "+30 6977421229"
+        },
+        {
+          "type": "Landline",
+          "number": "+30 2310464896"
+        }
+      ],
+      "email": "ablekos@uth.gr",
+      "website": "https://github.com/achilleasblekos",
+      "socialMedia": {
+        "Linkedin": "https://www.linkedin.com/in/achilleas-mplekos-550365225/"
+      },
+      "employments": [
+        {
+          "employer": "Centre for Research & Technology Hellas",
+          "site": "https://www.certh.gr",
+          "period": {
+            "from": "08/2022",
+            "to": "Present"
+          },
+          "field": {
+            "relatedToStudies": "yes",
+            "name": "Research Software Engineer"
+          },
+          "employerGeoCoordinates": {
+            "latitude": "40.5191",
+            "longitude": "22.9999"
+          }
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "name": "Eleni",
+      "surname": "Konstantinou",
+      "admissionYear": "2016",
+      "graduationDate": "12/2021",
+      "degreeGrade": "7.5",
+      "origin": {
+        "region": "Attica",
+        "city": "Marousi"
+      },
+      "currentAddress": {
+        "street": "Kifisias Avenue",
+        "number": "210",
+        "city": "Athens",
+        "zip": "15124",
+        "country": "Greece"
+      },
+      "phones": [
+        {
+          "type": "Mobile",
+          "number": "+ 30 6987654321"
+        }
+      ],
+      "email": "eleni.konst@example.com",
+      "website": "https://elenikon.dev",
+      "socialMedia": {
+        "X": "twitter.com/elenikon",
+        "Linkedin": "https://www.linkedin.com/in/elenikon"
+      },
+      "employments": [
+        {
+          "employer": "eFood",
+          "site": "https://efood.gr",
+          "period": {
+            "from": "03/2022",
+            "to": "05/2024"
+          },
+          "field": {
+            "relatedToStudies": "no",
+            "name": "Customer Support"
+          },
+          "employerGeoCoordinates": {
+            "latitude": "37.9838",
+            "longitude": "23.7275"
+          }
+        },
+        {
+          "employer": "SingularLogic",
+          "site": "https://singularlogic.eu",
+          "period": {
+            "from": "06/2024",
+            "to": "Present"
+          },
+          "field": {
+            "relatedToStudies": "yes",
+            "name": "System Analysis"
+          },
+          "employerGeoCoordinates": {
+            "latitude": "37.9810",
+            "longitude": "23.7456"
+          }
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "name": "Kostas",
+      "surname": "Alexandris",
+      "admissionYear": "2018",
+      "graduationDate": "11/2023",
+      "degreeGrade": "9.0",
+      "origin": {
+        "region": "Magnesia",
+        "city": "Volos"
+      },
+      "currentAddress": {
+        "street": "Yiolkou",
+        "number": "150",
+        "city": "Volos",
+        "zip": "38221",
+        "country": "Greece"
+      },
+      "phones": [
+        {
+          "type": "Mobile",
+          "number": "+30 6934567890"
+        }
+      ],
+      "email": "kostas.alex@example.com",
+      "website": "https://kostasdev.com",
+      "socialMedia": {
+        "Facebook": "fb.com/kostas.alex",
+        "X": "twitter.com/kostasalex"
+      },
+      "employments": [
+        {
+          "employer": "OTE Group",
+          "site": "https://ote.gr",
+          "period": {
+            "from": "01/2024",
+            "to": "Present"
+          },
+          "field": {
+            "relatedToStudies": "yes",
+            "name": "Network Management"
+          },
+          "employerGeoCoordinates": {
+            "latitude": "37.9945",
+            "longitude": "23.7353"
+          }
+        }
+      ]
+    }
+  ]
+}

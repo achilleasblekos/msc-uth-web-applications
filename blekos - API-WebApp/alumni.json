@@ -1,0 +1,548 @@
+{
+  "general": {
+    "geoCoordinates": {
+      "latitude": "40.6401",
+      "longitude": "22.9444"
+    },
+    "timestamp": "2025-06-07T18:00:00Z",
+    "systemMessage": "Welcome to the alumni platform!",
+    "username": "admin"
+  },
+  "graduates": [
+    {
+      "id": "1",
+      "name": "Achilleas",
+      "surname": "Blekos",
+      "admissionYear": "2015",
+      "graduationDate": "12/2021",
+      "degreeGrade": "6.63",
+      "origin": { "region": "Thermi", "city": "Thessaloniki" },
+      "currentAddress": {
+        "street": "Dimokritou",
+        "number": "13",
+        "city": "Thermi",
+        "zip": "57001",
+        "country": "Greece"
+      },
+      "phones": [
+        { "type": "Mobile", "number": "+30 6977421229" },
+        { "type": "Landline", "number": "+30 2310464896" }
+      ],
+      "email": "ablekos@uth.gr",
+      "website": "https://github.com/achilleasblekos",
+      "socialMedia": {
+        "Linkedin": "https://www.linkedin.com/in/achilleas-mplekos-550365225/"
+      },
+      "employments": [
+        {
+          "employer": "Centre for Research & Technology Hellas",
+          "site": "https://www.certh.gr",
+          "period": { "from": "08/2022", "to": "Present" },
+          "field": {
+            "relatedToStudies": "yes",
+            "name": "Research Software Engineer"
+          },
+          "employerGeoCoordinates": {
+            "latitude": "40.5191",
+            "longitude": "22.9999"
+          }
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "name": "Eleni",
+      "surname": "Konstantinou",
+      "admissionYear": "2016",
+      "graduationDate": "12/2021",
+      "degreeGrade": "7.5",
+      "origin": { "region": "Attica", "city": "Marousi" },
+      "currentAddress": {
+        "street": "Kifisias Avenue",
+        "number": "210",
+        "city": "Athens",
+        "zip": "15124",
+        "country": "Greece"
+      },
+      "phones": [{ "type": "Mobile", "number": "+30 6987654321" }],
+      "email": "eleni.konst@example.com",
+      "website": "https://elenikon.dev",
+      "socialMedia": {
+        "X": "twitter.com/elenikon",
+        "Linkedin": "https://www.linkedin.com/in/elenikon"
+      },
+      "employments": [
+        {
+          "employer": "eFood",
+          "site": "https://efood.gr",
+          "period": { "from": "03/2022", "to": "05/2024" },
+          "field": { "relatedToStudies": "no", "name": "Customer Support" },
+          "employerGeoCoordinates": {
+            "latitude": "37.9838",
+            "longitude": "23.7275"
+          }
+        },
+        {
+          "employer": "SingularLogic",
+          "site": "https://singularlogic.eu",
+          "period": { "from": "06/2024", "to": "Present" },
+          "field": { "relatedToStudies": "yes", "name": "System Analysis" },
+          "employerGeoCoordinates": {
+            "latitude": "37.9810",
+            "longitude": "23.7456"
+          }
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "name": "Kostas",
+      "surname": "Alexandris",
+      "admissionYear": "2018",
+      "graduationDate": "11/2023",
+      "degreeGrade": "9.0",
+      "origin": { "region": "Magnesia", "city": "Volos" },
+      "currentAddress": {
+        "street": "Yiolkou",
+        "number": "150",
+        "city": "Volos",
+        "zip": "38221",
+        "country": "Greece"
+      },
+      "phones": [{ "type": "Mobile", "number": "+30 6934567890" }],
+      "email": "kostas.alex@example.com",
+      "website": "https://kostasdev.com",
+      "socialMedia": {
+        "Facebook": "fb.com/kostas.alex",
+        "X": "twitter.com/kostas.alex"
+      },
+      "employments": [
+        {
+          "employer": "OTE Group",
+          "site": "https://ote.gr",
+          "period": { "from": "01/2024", "to": "Present" },
+          "field": { "relatedToStudies": "yes", "name": "Network Management" },
+          "employerGeoCoordinates": {
+            "latitude": "37.9945",
+            "longitude": "23.7353"
+          }
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "name": "Maria",
+      "surname": "Papadopoulou",
+      "admissionYear": "2014",
+      "graduationDate": "10/2020",
+      "degreeGrade": "8.4",
+      "origin": { "region": "Attica", "city": "Athens" },
+      "currentAddress": {
+        "street": "Alexandras Avenue",
+        "number": "45",
+        "city": "Athens",
+        "zip": "11473",
+        "country": "Greece"
+      },
+      "phones": [{ "type": "Mobile", "number": "+30 6978901234" }],
+      "email": "maria.papadopoulou@gmail.com",
+      "website": "https://mariapap.com",
+      "socialMedia": {
+        "Instagram": "instagram.com/maria.papadopoulou",
+        "Linkedin": "linkedin.com/in/mariapapadopoulou"
+      },
+      "employments": [
+        {
+          "employer": "Eurobank",
+          "site": "https://www.eurobank.gr",
+          "period": { "from": "11/2020", "to": "Present" },
+          "field": { "relatedToStudies": "yes", "name": "Data Analyst" },
+          "employerGeoCoordinates": {
+            "latitude": "37.9838",
+            "longitude": "23.7275"
+          }
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "name": "John",
+      "surname": "Smith",
+      "admissionYear": "2012",
+      "graduationDate": "06/2017",
+      "degreeGrade": "7.8",
+      "origin": { "region": "Central Macedonia", "city": "Serres" },
+      "currentAddress": {
+        "street": "Main Street",
+        "number": "99",
+        "city": "London",
+        "zip": "SW1A1AA",
+        "country": "United Kingdom"
+      },
+      "phones": [{ "type": "Mobile", "number": "+44 7700900000" }],
+      "email": "john.smith@alumni.uk",
+      "website": "https://johnsmith.dev",
+      "socialMedia": {
+        "Facebook": "facebook.com/john.smith",
+        "Linkedin": "linkedin.com/in/johnsmith"
+      },
+      "employments": [
+        {
+          "employer": "HSBC",
+          "site": "https://hsbc.com",
+          "period": { "from": "09/2017", "to": "08/2020" },
+          "field": { "relatedToStudies": "yes", "name": "IT Auditor" },
+          "employerGeoCoordinates": {
+            "latitude": "51.5074",
+            "longitude": "-0.1278"
+          }
+        },
+        {
+          "employer": "Google UK",
+          "site": "https://google.co.uk",
+          "period": { "from": "09/2020", "to": "Present" },
+          "field": { "relatedToStudies": "yes", "name": "Cloud Engineer" },
+          "employerGeoCoordinates": {
+            "latitude": "51.5074",
+            "longitude": "-0.1278"
+          }
+        }
+      ]
+    },
+    {
+      "id": "6",
+      "name": "Dimitris",
+      "surname": "Georgiou",
+      "admissionYear": "2017",
+      "graduationDate": "07/2022",
+      "degreeGrade": "8.9",
+      "origin": { "region": "Crete", "city": "Heraklion" },
+      "currentAddress": {
+        "street": "Venizelou",
+        "number": "120",
+        "city": "Heraklion",
+        "zip": "71202",
+        "country": "Greece"
+      },
+      "phones": [{ "type": "Mobile", "number": "+30 6998765432" }],
+      "email": "d.georgiou@heraklion.gr",
+      "website": "https://dimigeo.com",
+      "socialMedia": {
+        "Instagram": "instagram.com/dimigeo"
+      },
+      "employments": [
+        {
+          "employer": "University of Crete",
+          "site": "https://uoc.gr",
+          "period": { "from": "10/2022", "to": "Present" },
+          "field": { "relatedToStudies": "yes", "name": "Research Associate" },
+          "employerGeoCoordinates": {
+            "latitude": "35.3387",
+            "longitude": "25.1442"
+          }
+        }
+      ]
+    },
+    {
+      "id": "7",
+      "name": "Vasiliki",
+      "surname": "Spanou",
+      "admissionYear": "2013",
+      "graduationDate": "06/2018",
+      "degreeGrade": "7.1",
+      "origin": { "region": "Epirus", "city": "Ioannina" },
+      "currentAddress": {
+        "street": "Karamanli",
+        "number": "8",
+        "city": "Ioannina",
+        "zip": "45221",
+        "country": "Greece"
+      },
+      "phones": [{ "type": "Mobile", "number": "+30 6955112233" }],
+      "email": "spanou.vasiliki@alumni.ioa.gr",
+      "website": "",
+      "socialMedia": {
+        "Facebook": "facebook.com/vasiliki.spanou"
+      },
+      "employments": [
+        {
+          "employer": "Public Power Corporation",
+          "site": "https://dei.gr",
+          "period": { "from": "10/2018", "to": "11/2022" },
+          "field": { "relatedToStudies": "no", "name": "Call Center Agent" },
+          "employerGeoCoordinates": {
+            "latitude": "39.6650",
+            "longitude": "20.8537"
+          }
+        }
+      ]
+    },
+    {
+      "id": "8",
+      "name": "Nikos",
+      "surname": "Christodoulou",
+      "admissionYear": "2016",
+      "graduationDate": "11/2022",
+      "degreeGrade": "8.2",
+      "origin": { "region": "Peloponnese", "city": "Kalamata" },
+      "currentAddress": {
+        "street": "Navarinou",
+        "number": "56",
+        "city": "Kalamata",
+        "zip": "24100",
+        "country": "Greece"
+      },
+      "phones": [{ "type": "Mobile", "number": "+30 6971234567" }],
+      "email": "nikos.christo@uth.gr",
+      "website": "",
+      "socialMedia": {
+        "Linkedin": "linkedin.com/in/nikoschristodoulou"
+      },
+      "employments": [
+        {
+          "employer": "Municipality of Kalamata",
+          "site": "https://kalamata.gr",
+          "period": { "from": "01/2023", "to": "Present" },
+          "field": { "relatedToStudies": "no", "name": "Civil Servant" },
+          "employerGeoCoordinates": {
+            "latitude": "37.0386",
+            "longitude": "22.1141"
+          }
+        }
+      ]
+    },
+    {
+      "id": "9",
+      "name": "Irina",
+      "surname": "Ivanova",
+      "admissionYear": "2011",
+      "graduationDate": "07/2016",
+      "degreeGrade": "9.5",
+      "origin": { "region": "Odessa", "city": "Odessa" },
+      "currentAddress": {
+        "street": "Lenina Street",
+        "number": "19",
+        "city": "Vienna",
+        "zip": "1010",
+        "country": "Austria"
+      },
+      "phones": [{ "type": "Mobile", "number": "+43 660 9988776" }],
+      "email": "irina.ivanova@vienna.at",
+      "website": "https://irinaiv.com",
+      "socialMedia": {
+        "Instagram": "instagram.com/irina.ivanova",
+        "Linkedin": "linkedin.com/in/irina-ivanova"
+      },
+      "employments": [
+        {
+          "employer": "Austrian Institute of Technology",
+          "site": "https://ait.ac.at",
+          "period": { "from": "09/2016", "to": "03/2021" },
+          "field": { "relatedToStudies": "yes", "name": "Research Scientist" },
+          "employerGeoCoordinates": {
+            "latitude": "48.2082",
+            "longitude": "16.3738"
+          }
+        },
+        {
+          "employer": "Vienna University",
+          "site": "https://univie.ac.at",
+          "period": { "from": "04/2021", "to": "Present" },
+          "field": { "relatedToStudies": "yes", "name": "Lecturer" },
+          "employerGeoCoordinates": {
+            "latitude": "48.2132",
+            "longitude": "16.3606"
+          }
+        }
+      ]
+    },
+    {
+      "id": "10",
+      "name": "Stefanos",
+      "surname": "Katsaros",
+      "admissionYear": "2013",
+      "graduationDate": "10/2019",
+      "degreeGrade": "7.6",
+      "origin": { "region": "Macedonia", "city": "Kozani" },
+      "currentAddress": {
+        "street": "Ethnikis Antistaseos",
+        "number": "72",
+        "city": "Kozani",
+        "zip": "50100",
+        "country": "Greece"
+      },
+      "phones": [
+        { "type": "Mobile", "number": "+30 6980000001" },
+        { "type": "Landline", "number": "+30 2461044444" }
+      ],
+      "email": "stef.katsaros@gmail.com",
+      "website": "",
+      "socialMedia": {
+        "X": "twitter.com/stefanoskats"
+      },
+      "employments": [
+        {
+          "employer": "DEH Kozani",
+          "site": "https://dei.gr",
+          "period": { "from": "12/2019", "to": "Present" },
+          "field": { "relatedToStudies": "yes", "name": "Electrical Engineer" },
+          "employerGeoCoordinates": {
+            "latitude": "40.3006",
+            "longitude": "21.7896"
+          }
+        }
+      ]
+    },
+    {
+      "id": "11",
+      "name": "Petros",
+      "surname": "Demetriou",
+      "admissionYear": "2010",
+      "graduationDate": "06/2016",
+      "degreeGrade": "8.0",
+      "origin": { "region": "Thessaly", "city": "Larissa" },
+      "currentAddress": {
+        "street": "Ifestou",
+        "number": "6",
+        "city": "Larissa",
+        "zip": "41335",
+        "country": "Greece"
+      },
+      "phones": [{ "type": "Mobile", "number": "+30 6941122334" }],
+      "email": "petrosd@larissa.gr",
+      "website": "",
+      "socialMedia": {
+        "Linkedin": "linkedin.com/in/petrosdemetriou"
+      },
+      "employments": [
+        {
+          "employer": "University of Thessaly",
+          "site": "https://uth.gr",
+          "period": { "from": "10/2016", "to": "06/2020" },
+          "field": { "relatedToStudies": "yes", "name": "Lab Assistant" },
+          "employerGeoCoordinates": {
+            "latitude": "39.6390",
+            "longitude": "22.4191"
+          }
+        }
+      ]
+    },
+    {
+      "id": "12",
+      "name": "Giannis",
+      "surname": "Economou",
+      "admissionYear": "2015",
+      "graduationDate": "06/2022",
+      "degreeGrade": "8.6",
+      "origin": { "region": "Central Greece", "city": "Lamia" },
+      "currentAddress": {
+        "street": "Aristotelous",
+        "number": "7",
+        "city": "Lamia",
+        "zip": "35100",
+        "country": "Greece"
+      },
+      "phones": [{ "type": "Mobile", "number": "+30 6944111111" }],
+      "email": "giannis.eco@lamia.gr",
+      "website": "",
+      "socialMedia": {
+        "Linkedin": "linkedin.com/in/gianniseconomou",
+        "Facebook": "facebook.com/giannis.eco"
+      },
+      "employments": [
+        {
+          "employer": "OTE Lamia",
+          "site": "https://ote.gr",
+          "period": { "from": "09/2022", "to": "Present" },
+          "field": { "relatedToStudies": "yes", "name": "Telecom Engineer" },
+          "employerGeoCoordinates": {
+            "latitude": "38.9005",
+            "longitude": "22.4343"
+          }
+        }
+      ]
+    },
+    {
+      "id": "13",
+      "name": "Sofia",
+      "surname": "Papagianni",
+      "admissionYear": "2017",
+      "graduationDate": "09/2023",
+      "degreeGrade": "8.3",
+      "origin": { "region": "Western Macedonia", "city": "Kastoria" },
+      "currentAddress": {
+        "street": "Fleming",
+        "number": "21",
+        "city": "Kastoria",
+        "zip": "52100",
+        "country": "Greece"
+      },
+      "phones": [{ "type": "Mobile", "number": "+30 6988555544" }],
+      "email": "sofia.papagianni@kastoria.gr",
+      "website": "",
+      "socialMedia": {
+        "Instagram": "instagram.com/sofiapapagianni"
+      },
+      "employments": [
+        {
+          "employer": "Municipality of Kastoria",
+          "site": "https://kastoria.gov.gr",
+          "period": { "from": "10/2023", "to": "Present" },
+          "field": {
+            "relatedToStudies": "no",
+            "name": "Administrative Assistant"
+          },
+          "employerGeoCoordinates": {
+            "latitude": "40.5197",
+            "longitude": "21.2687"
+          }
+        }
+      ]
+    },
+    {
+      "id": "14",
+      "name": "Michael",
+      "surname": "Brown",
+      "admissionYear": "2010",
+      "graduationDate": "07/2015",
+      "degreeGrade": "9.2",
+      "origin": { "region": "California", "city": "San Diego" },
+      "currentAddress": {
+        "street": "5th Avenue",
+        "number": "200",
+        "city": "San Francisco",
+        "zip": "94103",
+        "country": "USA"
+      },
+      "phones": [{ "type": "Mobile", "number": "+1 4155550199" }],
+      "email": "michael.brown@alumni.stanford.edu",
+      "website": "https://michaelbrown.us",
+      "socialMedia": {
+        "Linkedin": "linkedin.com/in/michaelbrown",
+        "X": "twitter.com/michaelbrown"
+      },
+      "employments": [
+        {
+          "employer": "Stanford University",
+          "site": "https://stanford.edu",
+          "period": { "from": "09/2015", "to": "08/2018" },
+          "field": { "relatedToStudies": "yes", "name": "Research Assistant" },
+          "employerGeoCoordinates": {
+            "latitude": "37.4275",
+            "longitude": "-122.1697"
+          }
+        },
+        {
+          "employer": "Apple Inc.",
+          "site": "https://apple.com",
+          "period": { "from": "09/2018", "to": "Present" },
+          "field": { "relatedToStudies": "yes", "name": "Software Engineer" },
+          "employerGeoCoordinates": {
+            "latitude": "37.3349",
+            "longitude": "-122.0090"
+          }
+        }
+      ]
+    }
+  ]
+}
